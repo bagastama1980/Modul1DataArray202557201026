@@ -15,6 +15,11 @@ public class Dataarray {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        String data[][] = {
+            {"ABDUL", "085646668991", "Kediri"},
+            {"KUSNO", "085646668992", "Trenggalek"},
+            {"PONIRAN", "085646668999", "Bojonegoro"}
+        };
     }
     
 }
